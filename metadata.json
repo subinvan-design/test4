@@ -1,0 +1,6 @@
+{
+  "name": "자기 소개 & AI 답변 비서",
+  "description": "실시간 커스텀 프로필 설정이 가능한 개인 포트폴리오와 방문자를 위한 Gemini 기반의 AI 답변 비서",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
